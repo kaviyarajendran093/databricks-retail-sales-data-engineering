@@ -1,0 +1,3 @@
+{"order_id": 1001, "customer_id": 201, "order_date": "2026-12-01", "product": "Laptop", "quantity": 1, "amount": 1299.99, "status": "Completed", "updated_at": "2026-12-01T10:15:00Z"}
+{"order_id": 1002, "customer_id": 202, "order_date": "2026-12-01", "product": "Wireless Mouse", "quantity": 2, "amount": 49.98, "status": "Completed", "updated_at": "2026-12-01T11:20:00Z"}
+{"order_id": 1003, "customer_id": 203, "order_date": "2026-12-02", "product": "Monitor", "quantity": 1, "amount": 249.5, "status": "Pending", "updated_at": "2026-12-02T09:05:00Z"}

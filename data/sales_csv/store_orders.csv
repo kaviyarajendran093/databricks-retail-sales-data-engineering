@@ -1,0 +1,6 @@
+order_id,customer_id,order_date,product,quantity,amount,status,updated_at
+2001,301,2026-12-04,Headphones,1,119.99,Completed,2026-12-04T09:00:00Z
+2002,302,2026-12-04,Phone Case,2,39.98,Completed,2026-12-04T10:30:00Z
+2003,303,2026-12-05,Tablet,1,499.0,Pending,2026-12-05T12:10:00Z
+2004,301,2026-12-05,Charger,2,59.98,Completed,2026-12-05T13:25:00Z
+2005,304,2026-12-06,Smartwatch,1,199.99,Returned,2026-12-06T15:40:00Z
